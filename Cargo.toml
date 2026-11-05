@@ -1,0 +1,98 @@
+[package]
+edition = "2021"
+name = "iit"
+version = "0.1.1"
+authors = ["Francisco Molina Burgos <pako.molina@gmail.com>"]
+build = false
+autolib = false
+autobins = false
+autoexamples = false
+autotests = false
+autobenches = false
+description = "Complete Integrated Information Theory (IIT) 3.0 library for calculating Phi and analyzing consciousness in neural systems"
+readme = "README.md"
+keywords = [
+    "neuroscience",
+    "consciousness",
+    "information-theory",
+    "phi",
+    "iit",
+]
+categories = [
+    "science",
+    "algorithms",
+]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Yatrogenesis/iit3"
+documentation = "https://docs.rs/iit"
+
+[lib]
+name = "iit"
+path = "src/lib.rs"
+
+[[example]]
+name = "advanced_analysis"
+path = "examples/advanced_analysis.rs"
+
+[[example]]
+name = "basic_usage"
+path = "examples/basic_usage.rs"
+
+[[test]]
+name = "integration_tests"
+path = "tests/integration_tests.rs"
+
+[[bench]]
+name = "phi_bench"
+path = "benches/phi_bench.rs"
+harness = false
+
+[dependencies.itertools]
+version = "0.13"
+
+[dependencies.lru]
+version = "0.12"
+
+[dependencies.nalgebra]
+version = "0.33"
+
+[dependencies.ndarray]
+version = "0.16"
+features = [
+    "rayon",
+    "serde",
+]
+
+[dependencies.num-complex]
+version = "0.4"
+
+[dependencies.rand]
+version = "0.8"
+
+[dependencies.rand_distr]
+version = "0.4"
+
+[dependencies.rayon]
+version = "1.10"
+
+[dependencies.serde]
+version = "1.0"
+features = ["derive"]
+
+[dependencies.serde_json]
+version = "1.0"
+
+[dependencies.statrs]
+version = "0.17"
+
+[dependencies.thiserror]
+version = "1.0"
+
+[dev-dependencies.approx]
+version = "0.5"
+
+[dev-dependencies.criterion]
+version = "0.5"
+
+[dev-dependencies.proptest]
+version = "1.5"
