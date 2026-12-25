@@ -1,15 +1,15 @@
 [package]
 edition = "2021"
 name = "iit"
-version = "0.1.1"
-authors = ["Francisco Molina Burgos <pako.molina@gmail.com>"]
+version = "0.1.2"
+authors = ["Francisco Molina-Burgos"]
 build = false
 autolib = false
 autobins = false
 autoexamples = false
 autotests = false
 autobenches = false
-description = "Complete Integrated Information Theory (IIT) 3.0 library for calculating Phi and analyzing consciousness in neural systems"
+description = "Unfinished IIT 3.0 code: the exact Phi is always zero because the transition matrix is not read. Do not use the results"
 readme = "README.md"
 keywords = [
     "neuroscience",

@@ -14,7 +14,9 @@ use crate::error::{IITError, Result};
 use crate::repertoire::Repertoire;
 use ndarray::ArrayD;
 
-/// Compute Earth Mover's Distance between two repertoires.
+/// Total variation distance between two repertoires.
+///
+/// Known defect: this is not the Earth Mover's Distance with the Hamming distance of IIT 3.0.
 ///
 /// This is a simplified implementation for discrete binary states.
 /// For the full EMD, linear programming solvers would be needed.

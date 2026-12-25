@@ -1,7 +1,9 @@
 //! # Integrated Information Theory (IIT) 3.0 Library
 //!
-//! This library provides a complete implementation of Integrated Information Theory (IIT) 3.0,
-//! a mathematical framework for understanding consciousness and integrated information.
+//! Unfinished code for Integrated Information Theory (IIT) 3.0.
+//!
+//! **Do not use the results of this crate.** The transition probability matrix is not read, so the
+//! exact value of Phi is always 0. The README lists the known defects.
 //!
 //! ## Overview
 //!
@@ -65,10 +67,9 @@
 //!
 //! ## Performance
 //!
-//! - **Exact calculation**: Up to ~15 elements (exponential complexity)
-//! - **Geometric approximation**: Fast, good for qualitative analysis
-//! - **Spectral approximation**: Based on eigenvalue decomposition
-//! - **Mean field approximation**: For large systems (>100 elements)
+//! - **Exact calculation**: Up to ~15 elements (exponential complexity). Always returns 0.
+//! - **Geometric, spectral, mean field and tau**: formulas on the connections. They are not
+//!   approximations of Phi.
 //! - **Parallel computation**: Enabled by default using rayon
 
 pub mod causality;

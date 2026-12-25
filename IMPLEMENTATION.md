@@ -1,3 +1,6 @@
+> **Notice:** this document describes the design, not what the code does. The exact value of Phi is always 0. See the
+> known defects in [README.md](README.md).
+
 # IIT Library Implementation Details
 
 This document provides technical details about the implementation of the Integrated Information Theory (IIT) 3.0 library in Rust.

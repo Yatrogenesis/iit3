@@ -327,9 +327,8 @@ pub fn effect_repertoire(
     Ok(repertoire)
 }
 
-/// Compute conditional probability from TPM.
-///
-/// P(effect_state | cause_state)
+/// Known defect: this does not read the TPM or the states. It returns a uniform probability, so
+/// the exact Phi is always 0.
 fn compute_conditional_prob(
     effect_elements: &[usize],
     _effect_state: &[usize],
